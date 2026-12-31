@@ -1,5 +1,5 @@
 1.0.3 2026-12-30
-  - README: the stored CSD precedes the paper's 1-30 Hz filtering and rank normalisation (data availability statement "Raw CSD signal"; spectrum and signed integer values), replacing "not stated".
+  - README, new section at the end: the stored CSD precedes the paper's 1-30 Hz filtering and rank normalisation (data availability statement "Raw CSD signal"; spectrum and signed integer values).
   - Mark the single-segment CSD files as continuous recordings
   - This version combines pull requests 3 and 4.
 
